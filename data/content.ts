@@ -41,6 +41,30 @@ export const projects = [
     url: "https://dev-dynamo-official.vercel.app/",
   },
   {
+    title: "DDash",
+    category: "Business Intelligence / SaaS",
+    description:
+      "A modern business management and analytics dashboard designed to bring essential business insights, performance tracking and operational data into one unified platform.",
+    tags: ["Next.js", "TypeScript", "Supabase", "Analytics", "Dashboard"],
+    url: "https://ddash-by-devdynamo.vercel.app/",
+  },
+  {
+    title: "DD/UI",
+    category: "UI Component Library",
+    description:
+      "A free, modern React and Next.js component library by DevDynamo, featuring beautifully crafted neumorphic and soft UI components for building elegant web experiences.",
+    tags: ["React", "Next.js", "TypeScript", "UI Library", "Open Source"],
+    url: "https://ddui-by-devdynamo.vercel.app/",
+  },
+  {
+    title: "GetItDone",
+    category: "Service Marketplace / Platform",
+    description:
+      "A service marketplace platform connecting customers with skilled service providers, making it easier to discover workers, manage service requests and handle bookings.",
+    tags: ["Next.js", "TypeScript", "Supabase", "Marketplace", "Full Stack"],
+    url: "https://getitdone-online.vercel.app/worker",
+  },
+  {
     title: "Universal Business Management Platform",
     category: "Business system",
     description:
