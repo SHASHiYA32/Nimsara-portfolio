@@ -273,7 +273,7 @@ const PROJECTS_DATA: Record<string, ProjectData> = {
       "Marketplace",
       "Full Stack",
     ],
-    link: "https://getitdone-online.vercel.app/worker",
+    link: "https://getitdone-online.vercel.app/",
   },
 };
 
